@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de atividades</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 id="titulo-lista">Lista de atividades</h1>
+      <p class="data-lista" id="dataLista"></p>
+    </header>
+
+    <main>
+      <div class="lista" id="lista"></div>
+
+      <div class="controles">
+        <input type="text" id="tarefaInput" placeholder="Digite uma tarefa">
+        <button id="adicionarBtn">Adicionar</button>
+        <button id="limparBtn">Limpar</button>
+        <button id="salvarBtn">Salvar Lista</button>
+      </div>
+
+      <aside class="listas-salvas">
+        <h2>Listas Salvas</h2>
+        <ul id="listasSalvas"></ul>
+      </aside>
+    </main>
+  </div>
+
+  <audio id="risco-som" src="https://actions.google.com/sounds/v1/cartoon/marker_chirp_and_rub.ogg"></audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
